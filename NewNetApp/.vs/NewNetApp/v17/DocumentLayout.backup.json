@@ -1,0 +1,155 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nbric\\source\\repos\\NewNetApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DBDAB6AF-B7C6-4852-B274-73754A60AED8}|NewNetApp\\NewNetApp.csproj|c:\\users\\nbric\\source\\repos\\newnetapp\\newnetapp\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBDAB6AF-B7C6-4852-B274-73754A60AED8}|NewNetApp\\NewNetApp.csproj|solutionrelative:newnetapp\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBDAB6AF-B7C6-4852-B274-73754A60AED8}|NewNetApp\\NewNetApp.csproj|c:\\users\\nbric\\source\\repos\\newnetapp\\newnetapp\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBDAB6AF-B7C6-4852-B274-73754A60AED8}|NewNetApp\\NewNetApp.csproj|solutionrelative:newnetapp\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBDAB6AF-B7C6-4852-B274-73754A60AED8}|NewNetApp\\NewNetApp.csproj|c:\\users\\nbric\\source\\repos\\newnetapp\\newnetapp\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DBDAB6AF-B7C6-4852-B274-73754A60AED8}|NewNetApp\\NewNetApp.csproj|solutionrelative:newnetapp\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBDAB6AF-B7C6-4852-B274-73754A60AED8}|NewNetApp\\NewNetApp.csproj|c:\\users\\nbric\\source\\repos\\newnetapp\\newnetapp\\newnetapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DBDAB6AF-B7C6-4852-B274-73754A60AED8}|NewNetApp\\NewNetApp.csproj|solutionrelative:newnetapp\\newnetapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBDAB6AF-B7C6-4852-B274-73754A60AED8}|NewNetApp\\NewNetApp.csproj|c:\\users\\nbric\\source\\repos\\newnetapp\\newnetapp\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBDAB6AF-B7C6-4852-B274-73754A60AED8}|NewNetApp\\NewNetApp.csproj|solutionrelative:newnetapp\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBDAB6AF-B7C6-4852-B274-73754A60AED8}|NewNetApp\\NewNetApp.csproj|c:\\users\\nbric\\source\\repos\\newnetapp\\newnetapp\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DBDAB6AF-B7C6-4852-B274-73754A60AED8}|NewNetApp\\NewNetApp.csproj|solutionrelative:newnetapp\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBDAB6AF-B7C6-4852-B274-73754A60AED8}|NewNetApp\\NewNetApp.csproj|c:\\users\\nbric\\source\\repos\\newnetapp\\newnetapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DBDAB6AF-B7C6-4852-B274-73754A60AED8}|NewNetApp\\NewNetApp.csproj|solutionrelative:newnetapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBDAB6AF-B7C6-4852-B274-73754A60AED8}|NewNetApp\\NewNetApp.csproj|c:\\users\\nbric\\source\\repos\\newnetapp\\newnetapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBDAB6AF-B7C6-4852-B274-73754A60AED8}|NewNetApp\\NewNetApp.csproj|solutionrelative:newnetapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\nbric\\source\\repos\\NewNetApp\\NewNetApp\\MainPage.xaml",
+              "RelativeDocumentMoniker": "NewNetApp\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\nbric\\source\\repos\\NewNetApp\\NewNetApp\\MainPage.xaml",
+              "RelativeToolTip": "NewNetApp\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-06T00:47:36.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\nbric\\source\\repos\\NewNetApp\\NewNetApp\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "NewNetApp\\AppShell.xaml.cs",
+              "ToolTip": "C:\\Users\\nbric\\source\\repos\\NewNetApp\\NewNetApp\\AppShell.xaml.cs",
+              "RelativeToolTip": "NewNetApp\\AppShell.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T05:02:38.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\nbric\\source\\repos\\NewNetApp\\NewNetApp\\AppShell.xaml",
+              "RelativeDocumentMoniker": "NewNetApp\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\nbric\\source\\repos\\NewNetApp\\NewNetApp\\AppShell.xaml",
+              "RelativeToolTip": "NewNetApp\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-06T05:02:15.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\nbric\\source\\repos\\NewNetApp\\NewNetApp\\App.xaml.cs",
+              "RelativeDocumentMoniker": "NewNetApp\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\nbric\\source\\repos\\NewNetApp\\NewNetApp\\App.xaml.cs",
+              "RelativeToolTip": "NewNetApp\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T05:01:31.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\nbric\\source\\repos\\NewNetApp\\NewNetApp\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "NewNetApp\\MauiProgram.cs",
+              "ToolTip": "C:\\Users\\nbric\\source\\repos\\NewNetApp\\NewNetApp\\MauiProgram.cs",
+              "RelativeToolTip": "NewNetApp\\MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T05:01:01.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\nbric\\source\\repos\\NewNetApp\\NewNetApp\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "NewNetApp\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\nbric\\source\\repos\\NewNetApp\\NewNetApp\\MainPage.xaml.cs",
+              "RelativeToolTip": "NewNetApp\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T04:59:26.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NewNetApp.csproj",
+              "DocumentMoniker": "C:\\Users\\nbric\\source\\repos\\NewNetApp\\NewNetApp\\NewNetApp.csproj",
+              "RelativeDocumentMoniker": "NewNetApp\\NewNetApp.csproj",
+              "ToolTip": "C:\\Users\\nbric\\source\\repos\\NewNetApp\\NewNetApp\\NewNetApp.csproj",
+              "RelativeToolTip": "NewNetApp\\NewNetApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-06T00:36:33.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\nbric\\source\\repos\\NewNetApp\\NewNetApp\\App.xaml",
+              "RelativeDocumentMoniker": "NewNetApp\\App.xaml",
+              "ToolTip": "C:\\Users\\nbric\\source\\repos\\NewNetApp\\NewNetApp\\App.xaml",
+              "RelativeToolTip": "NewNetApp\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-06T00:33:56.878Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
